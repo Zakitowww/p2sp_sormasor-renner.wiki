@@ -7,7 +7,7 @@
 
 ## Analyse
 
-* [Cahier des charges]()
+* [Cahier des charges](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-2/2282.1-projet-p2-sp-id/p2sp_sormasor_renner/-/wikis/Cahier-des-charges)
 * [Spécifications détaillées]()
 * [Planning Gantt]()
 
