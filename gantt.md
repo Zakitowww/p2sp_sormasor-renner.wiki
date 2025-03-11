@@ -1,8 +1,7 @@
 ```mermaid
 gantt
 dateFormat  YYYY-MM-DD
-title Sample GANTT Chart
-
+title SwissDataRail Gantt
 section Initialisation
 cahier des charges: done, 2025-02-21, 2025-02-28
 specification detaillée: active, 2025-02-21, 2025-02-28
