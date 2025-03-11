@@ -18,7 +18,7 @@ finalisation: 2025-05-30, 2025-06-06
 rendu final: milestone, 2025-06-06,
 presentation: milestone, 2025-06-13,
 
-section documentation:
+section documentation
 manuel utilisateur: 2025-05-23, 14d
 manuel dev: 2025-05-23, 14d
 
