@@ -1,8 +1,3 @@
-
-<style>
-.mermaid .tick > text {rotate: -45deg; text-anchor: end !important;}
-</style>
-
 ```mermaid
 %% Example with slection of syntaxes
 gantt
