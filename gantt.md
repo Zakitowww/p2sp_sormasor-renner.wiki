@@ -1,5 +1,4 @@
 ```mermaid
-%% Example with slection of syntaxes
 gantt
 dateFormat  YYYY-MM-DD
 title Sample GANTT Chart
