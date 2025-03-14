@@ -7,9 +7,9 @@
 
 ## Analyse
 
-* [Cahier des charges](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-2/2282.1-projet-p2-sp-id/p2sp_sormasor_renner/-/wikis/Cahier-des-charges)
-* [Spécifications détaillées]()
-* [Planning Gantt]()
+* [Cahier des charges](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-2/2282.1-projet-p2-sp-id/p2sp_sormasor_renner/-/wikis/1. Cahier des charges)
+* [Spécifications détaillées](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-2/2282.1-projet-p2-sp-id/p2sp_sormasor_renner/-/wikis/2.%20Specifications%20detaill%C3%A9es)
+* [Planning Gantt](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-2/2282.1-projet-p2-sp-id/p2sp_sormasor_renner/-/wikis/3.%20Plannification%20Gantt)
 
 ## Conception
 
