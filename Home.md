@@ -19,6 +19,6 @@
 
 * [Slides (Visualisation)](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-2/2282.1-projet-p2-sp-id/p2sp_sormasor_renner/-/raw/dev/doc/Pr%C3%A9sentation%20P2%20-%20Visu.pdf?ref_type=heads&inline=false)
 * [Slides (P2)]()
-* [Manuel utilisateur]()
-* [Manuel développeur]()
+* [Manuel utilisateur](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-2/2282.1-projet-p2-sp-id/p2sp_sormasor_renner/-/wikis/4.%20Manuel%20utilisateur)
+* [Remarques](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-2/2282.1-projet-p2-sp-id/p2sp_sormasor_renner/-/wikis/5.%20Remarques)
 * [Notebooks](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-2/2282.1-projet-p2-sp-id/p2sp_sormasor_renner)
