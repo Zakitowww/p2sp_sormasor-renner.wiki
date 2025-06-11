@@ -21,4 +21,5 @@
 * [Slides (P2)]()
 * [Manuel utilisateur]()
 * [Manuel développeur]()
+* [Remarques]()
 * [Notebooks](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-2/2282.1-projet-p2-sp-id/p2sp_sormasor_renner)
