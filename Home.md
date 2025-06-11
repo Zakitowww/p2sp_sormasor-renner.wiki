@@ -12,8 +12,7 @@
 
 ## Conception
 
-* [Maquette initiale](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-2/2282.1-projet-p2-sp-id/p2sp_sormasor_renner/-/raw/dev/doc/maquettes/maquette_initiale.jpg?ref_type=heads&inline=false)
-<!-- * [Schéma de classes]() -->
+* ![maquette_initiale](uploads/b65ccd18a5bee5b1558d71853300fc80/maquette_initiale.jpg)
 
 ## Délivrables
 
