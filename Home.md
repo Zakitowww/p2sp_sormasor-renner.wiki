@@ -17,7 +17,7 @@
 
 ## Délivrables
 
-* Présentation_P2_-_Visu.pdf](uploads/769829378e800bef112f125ff3ae4f07/Présentation_P2_-_Visu.pdf)
+* [Présentation_P2_-_Visu.pdf](uploads/b31ad263c8b02d99060c0b15046021ad/Présentation_P2_-_Visu.pdf)
 * [Slides (P2)]()
 * [Manuel utilisateur](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-2/2282.1-projet-p2-sp-id/p2sp_sormasor_renner/-/wikis/4.%20Manuel%20utilisateur)
 * [Remarques](https://gitlab-etu.ing.he-arc.ch/isc/2024-25/niveau-2/2282.1-projet-p2-sp-id/p2sp_sormasor_renner/-/wikis/5.%20Remarques)
