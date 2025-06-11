@@ -12,7 +12,7 @@
 
 ## Conception
 
-* ![maquette_initiale](uploads/b65ccd18a5bee5b1558d71853300fc80/maquette_initiale.jpg)
+* [maquette_initiale](uploads/b65ccd18a5bee5b1558d71853300fc80/maquette_initiale.jpg)
 
 ## Délivrables
 
